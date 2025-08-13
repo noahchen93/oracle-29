@@ -1,0 +1,17 @@
+<svg width="120" height="120" xmlns="http://www.w3.org/2000/svg">
+    <!-- 足球球形 -->
+    <circle cx="60" cy="60" r="50" fill="#1A1A1A" stroke="#FFD700" stroke-width="3"/>
+    
+    <!-- 足球的五边形和六边形图案 -->
+    <path d="M60 10 L85 25 L75 55 H45 L35 25 Z" fill="#5A7F78" stroke="#F0EAD6" stroke-width="1.5"/>
+    <path d="M85 25 L110 60 L85 95 L60 110 L35 95 L10 60 L35 25" fill="none" stroke="#F0EAD6" stroke-width="1.5" stroke-dasharray="10,5"/>
+    
+    <!-- 中国风纹饰元素 -->
+    <path d="M60 40 Q70 35, 70 45 Q80 40, 75 50 Q85 50, 75 60 Q85 70, 75 70 Q80 80, 70 75 Q70 85, 60 80 Q50 85, 50 75 Q40 80, 45 70 Q35 70, 45 60 Q35 50, 45 50 Q40 40, 50 45 Q50 35, 60 40Z" fill="#EE2200" stroke="#FFD700" stroke-width="1"/>
+    
+    <!-- 大力神杯的抽象表示 -->
+    <path d="M60 35 L65 45 L70 60 L65 75 L60 80 L55 75 L50 60 L55 45 Z" fill="none" stroke="#FFD700" stroke-width="2"/>
+    
+    <!-- 星星元素，表示世界杯冠军 -->
+    <path d="M60 25 L62.5 32.5 L70 32.5 L65 37.5 L67.5 45 L60 40 L52.5 45 L55 37.5 L50 32.5 L57.5 32.5 Z" fill="#FFD700"/>
+</svg>

@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>逐梦冠军：中国足球世界之巅</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="styles.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'china-red': '#EE2200',
+                        'golden': '#FFD700',
+                        'dark-black': '#1A1A1A',
+                        'bronze-green': '#5A7F78',
+                        'ivory-white': '#F0EAD6',
+                        'amber-yellow': '#FFB000',
+                        'jade-blue': '#7EC8D7'
+                    },
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-dark-black text-ivory-white">
+    <header class="relative">
+        <!-- 导航栏 -->
+        <nav class="bg-dark-black border-b border-bronze-green">
+            <div class="container mx-auto px-4 py-3">
+                <div class="flex justify-between items-center">
+                    <div class="flex items-center">
+                        <img src="images/logo.svg" alt="逐梦冠军" class="h-12 mr-3">
+                        <span class="text-golden font-semibold text-lg">逐梦冠军</span>
+                    </div>
+                    
+                    <!-- 移动端菜单按钮 -->
+                    <button id="menu-toggle" class="md:hidden text-ivory-white">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+                        </svg>
+                    </button>
+                    
+                    <!-- 桌面端导航菜单 -->
+                    <div class="hidden md:flex items-center space-x-6">
+                        <a href="index.html" class="text-ivory-white hover:text-golden transition-colors">首页</a>
+                        <a href="team.html" class="text-ivory-white hover:text-golden transition-colors">球队阵容</a>
+                        <a href="journey.html" class="text-ivory-white hover:text-golden transition-colors">夺冠之路</a>
+                        <a href="highlights.html" class="text-ivory-white hover:text-golden transition-colors">精彩回顾</a>
+                        <a href="fanzone.html" class="text-ivory-white hover:text-golden transition-colors">球迷之声</a>
+                        <a href="data.html" class="text-ivory-white hover:text-golden transition-colors">赛事数据</a>
+                        <a href="coach.html" class="text-ivory-white hover:text-golden transition-colors">主教练板块</a>
+                        <a href="interactive.html" class="text-ivory-white hover:text-golden transition-colors">互动元素</a>
+                        <a href="documentary.html" class="text-ivory-white hover:text-golden transition-colors">纪录片模式</a>
+                        <a href="merchandise.html" class="text-ivory-white hover:text-golden transition-colors">商品专区</a>
+                    </div>
+                </div>
+                
+                <!-- 移动端导航菜单 (默认隐藏) -->
+                <div id="mobile-menu" class="md:hidden hidden pt-4 pb-2 space-y-2">
+                    <a href="index.html" class="block py-2 text-ivory-white hover:text-golden transition-colors">首页</a>
+                    <a href="team.html" class="block py-2 text-ivory-white hover:text-golden transition-colors">球队阵容</a>
+                    <a href="journey.html" class="block py-2 text-ivory-white hover:text-golden transition-colors">夺冠之路</a>
+                    <a href="highlights.html" class="block py-2 text-ivory-white hover:text-golden transition-colors">精彩回顾</a>
+                    <a href="fanzone.html" class="block py-2 text-ivory-white hover:text-golden transition-colors">球迷之声</a>
+                    <a href="data.html" class="block py-2 text-ivory-white hover:text-golden transition-colors">赛事数据</a>
+                    <a href="coach.html" class="block py-2 text-ivory-white hover:text-golden transition-colors">主教练板块</a>
+                    <a href="interactive.html" class="block py-2 text-ivory-white hover:text-golden transition-colors">互动元素</a>
+                    <a href="documentary.html" class="block py-2 text-ivory-white hover:text-golden transition-colors">纪录片模式</a>
+                    <a href="merchandise.html" class="block py-2 text-ivory-white hover:text-golden transition-colors">商品专区</a>
+                </div>
+            </div>
+        </nav>
+
+        <!-- 英雄区域 -->
+        <div class="hero-section relative bg-gradient-to-b from-dark-black to-bronze-green">
+            <div class="container mx-auto px-4 py-20 md:py-32 text-center">
+                <h1 class="text-4xl md:text-6xl font-bold mb-8 text-china-red">
+                    中国足球创造历史：<span class="text-golden">勇夺世界杯冠军</span>
+                </h1>
+                
+                <!-- 图片占位符 -->
+                <div class="mt-8 mx-auto max-w-4xl border-4 border-golden p-4 bg-dark-black bg-opacity-70 rounded-lg shadow-2xl">
+                    <div class="aspect-w-16 aspect-h-9 flex justify-center items-center">
+                        <div class="text-center p-6">
+                            <svg class="w-20 h-20 mx-auto mb-4" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1" d="M4 16l4.586-4.586a2 2 0 012.828 0L16 16m-2-2l1.586-1.586a2 2 0 012.828 0L20 14m-6-6h.01M6 20h12a2 2 0 002-2V6a2 2 0 00-2-2H6a2 2 0 00-2 2v12a2 2 0 002 2z" />
+                            </svg>
+                            <p class="text-xl text-golden mb-4">冠军时刻：中国队队长高高举起世界杯奖杯</p>
+                            <p class="text-ivory-white opacity-80">中国足球队创造历史，首次夺得世界杯冠军，实现了几代人的梦想</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- 装饰性背景元素 -->
+            <div class="absolute inset-0 overflow-hidden pointer-events-none opacity-10">
+                <div class="pattern-bronze absolute inset-0"></div>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- 简介区域 -->
+        <section class="py-16 bg-dark-black">
+            <div class="container mx-auto px-4">
+                <div class="max-w-3xl mx-auto text-center">
+                    <h2 class="text-3xl font-bold mb-6 text-golden">历史性突破</h2>
+                    <p class="text-lg mb-6">
+                        中国国家男子足球队作为世界杯历史上的"黑马"，以不可阻挡的决心和团队精神，
+                        完成了从亚洲区域出线到世界之巅的伟大征程，向世界展示了中国足球的实力与荣耀。
+                    </p>
+                    <p class="text-lg mb-8">
+                        这一历史性突破不仅是中国足球的里程碑，更是中国体育发展史上的辉煌篇章，
+                        激励着无数中国青少年追逐足球梦想。
+                    </p>
+                    <a href="journey.html" class="inline-block px-6 py-3 bg-china-red text-ivory-white rounded-lg hover:bg-opacity-90 transition-colors">
+                        探索夺冠历程
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- 特色板块导航 -->
+        <section class="py-16 bg-bronze-green bg-opacity-20">
+            <div class="container mx-auto px-4">
+                <h2 class="text-3xl font-bold mb-12 text-center text-golden">探索冠军之旅</h2>
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    <!-- 特色卡片1：球队阵容 -->
+                    <div class="bg-dark-black border border-bronze-green rounded-lg overflow-hidden shadow-xl hover:shadow-2xl transition-all">
+                        <div class="aspect-w-16 aspect-h-9 bg-bronze-green bg-opacity-30 flex items-center justify-center">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="h-16 w-16 text-golden" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z" />
+                            </svg>
+                        </div>
+                        <div class="p-6">
+                            <h3 class="text-xl font-bold mb-2 text-golden">23人冠军阵容</h3>
+                            <p class="mb-4">探索那些创造历史的球员，了解他们的独特技能、风格和故事。</p>
+                            <a href="team.html" class="inline-block text-china-red hover:text-golden transition-colors">查看详情 →</a>
+                        </div>
+                    </div>
+                    
+                    <!-- 特色卡片2：精彩瞬间 -->
+                    <div class="bg-dark-black border border-bronze-green rounded-lg overflow-hidden shadow-xl hover:shadow-2xl transition-all">
+                        <div class="aspect-w-16 aspect-h-9 bg-bronze-green bg-opacity-30 flex items-center justify-center">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="h-16 w-16 text-golden" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1" d="M11.049 2.927c.3-.921 1.603-.921 1.902 0l1.519 4.674a1 1 0 00.95.69h4.915c.969 0 1.371 1.24.588 1.81l-3.976 2.888a1 1 0 00-.363 1.118l1.518 4.674c.3.922-.755 1.688-1.538 1.118l-3.976-2.888a1 1 0 00-1.176 0l-3.976 2.888c-.783.57-1.838-.197-1.538-1.118l1.518-4.674a1 1 0 00-.363-1.118l-3.976-2.888c-.784-.57-.38-1.81.588-1.81h4.914a1 1 0 00.951-.69l1.519-4.674z" />
+                            </svg>
+                        </div>
+                        <div class="p-6">
+                            <h3 class="text-xl font-bold mb-2 text-golden">精彩瞬间</h3>
+                            <p class="mb-4">重温那些惊心动魄的进球、扑救和决定比赛的关键战术时刻。</p>
+                            <a href="highlights.html" class="inline-block text-china-red hover:text-golden transition-colors">查看详情 →</a>
+                        </div>
+                    </div>
+                    
+                    <!-- 特色卡片3：夺冠路线 -->
+                    <div class="bg-dark-black border border-bronze-green rounded-lg overflow-hidden shadow-xl hover:shadow-2xl transition-all">
+                        <div class="aspect-w-16 aspect-h-9 bg-bronze-green bg-opacity-30 flex items-center justify-center">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="h-16 w-16 text-golden" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1" d="M9 20l-5.447-2.724A1 1 0 013 16.382V5.618a1 1 0 011.447-.894L9 7m0 13l6-3m-6 3V7m6 10l4.553 2.276A1 1 0 0021 18.382V7.618a1 1 0 00-.553-.894L15 4m0 13V4m0 0L9 7" />
+                            </svg>
+                        </div>
+                        <div class="p-6">
+                            <h3 class="text-xl font-bold mb-2 text-golden">夺冠路线</h3>
+                            <p class="mb-4">了解中国队如何从亚洲区预选赛一路过关斩将，直至世界杯决赛。</p>
+                            <a href="journey.html" class="inline-block text-china-red hover:text-golden transition-colors">查看详情 →</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 时间线概览 -->
+        <section class="py-16 bg-dark-black">
+            <div class="container mx-auto px-4">
+                <h2 class="text-3xl font-bold mb-12 text-center text-golden">夺冠历程时间线</h2>
+                
+                <div class="relative max-w-4xl mx-auto">
+                    <!-- 连接线 -->
+                    <div class="absolute left-1/2 transform -translate-x-1/2 h-full w-1 bg-bronze-green"></div>
+                    
+                    <!-- 时间线节点1 -->
+                    <div class="relative mb-16">
+                        <div class="absolute left-1/2 transform -translate-x-1/2 -mt-3 w-6 h-6 rounded-full border-4 border-golden bg-dark-black"></div>
+                        <div class="ml-0 md:ml-auto md:mr-[50%] md:pr-12 md:w-1/2">
+                            <div class="p-6 bg-bronze-green bg-opacity-20 rounded-lg border border-bronze-green">
+                                <h3 class="text-xl font-bold mb-2 text-golden">亚洲区预选赛</h3>
+                                <p class="text-ivory-white">中国队以不败战绩提前出线，展现出强大的竞争力和团队凝聚力。</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- 时间线节点2 -->
+                    <div class="relative mb-16">
+                        <div class="absolute left-1/2 transform -translate-x-1/2 -mt-3 w-6 h-6 rounded-full border-4 border-golden bg-dark-black"></div>
+                        <div class="mr-0 md:mr-auto md:ml-[50%] md:pl-12 md:w-1/2">
+                            <div class="p-6 bg-bronze-green bg-opacity-20 rounded-lg border border-bronze-green">
+                                <h3 class="text-xl font-bold mb-2 text-golden">小组赛</h3>
+                                <p class="text-ivory-white">面对强敌，中国队展现出色防守与高效反击，力克对手，以小组第一晋级。</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- 时间线节点3 -->
+                    <div class="relative mb-16">
+                        <div class="absolute left-1/2 transform -translate-x-1/2 -mt-3 w-6 h-6 rounded-full border-4 border-golden bg-dark-black"></div>
+                        <div class="ml-0 md:ml-auto md:mr-[50%] md:pr-12 md:w-1/2">
+                            <div class="p-6 bg-bronze-green bg-opacity-20 rounded-lg border border-bronze-green">
+                                <h3 class="text-xl font-bold mb-2 text-golden">1/8决赛</h3>
+                                <p class="text-ivory-white">惊心动魄的比赛中，中国队凭借主教练的战术调整和球员的出色发挥，逆转取胜。</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- 时间线节点4 -->
+                    <div class="relative mb-16">
+                        <div class="absolute left-1/2 transform -translate-x-1/2 -mt-3 w-6 h-6 rounded-full border-4 border-golden bg-dark-black"></div>
+                        <div class="mr-0 md:mr-auto md:ml-[50%] md:pl-12 md:w-1/2">
+                            <div class="p-6 bg-bronze-green bg-opacity-20 rounded-lg border border-bronze-green">
+                                <h3 class="text-xl font-bold mb-2 text-golden">1/4决赛</h3>
+                                <p class="text-ivory-white">中国队展现强大心理素质，在点球大战中击败老牌强队，创造历史。</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- 时间线节点5 -->
+                    <div class="relative mb-16">
+                        <div class="absolute left-1/2 transform -translate-x-1/2 -mt-3 w-6 h-6 rounded-full border-4 border-golden bg-dark-black"></div>
+                        <div class="ml-0 md:ml-auto md:mr-[50%] md:pr-12 md:w-1/2">
+                            <div class="p-6 bg-bronze-green bg-opacity-20 rounded-lg border border-bronze-green">
+                                <h3 class="text-xl font-bold mb-2 text-golden">半决赛</h3>
+                                <p class="text-ivory-white">比赛中，中国队全场压制对手，以2-0的完美比分晋级决赛。</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- 时间线节点6 -->
+                    <div class="relative">
+                        <div class="absolute left-1/2 transform -translate-x-1/2 -mt-3 w-8 h-8 rounded-full border-4 border-china-red bg-golden"></div>
+                        <div class="mr-0 md:mr-auto md:ml-[50%] md:pl-12 md:w-1/2">
+                            <div class="p-6 bg-china-red bg-opacity-20 rounded-lg border-2 border-golden">
+                                <h3 class="text-xl font-bold mb-2 text-golden">世界杯决赛</h3>
+                                <p class="text-ivory-white">历史性的90分钟，中国队以1-0战胜对手，首次捧起大力神杯，创造足球奇迹！</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 号召性行动区域 -->
+        <section class="py-16 bg-gradient-to-r from-dark-black to-bronze-green text-center">
+            <div class="container mx-auto px-4">
+                <h2 class="text-3xl font-bold mb-6 text-golden">共同庆祝这一历史性时刻</h2>
+                <p class="text-lg mb-8 max-w-2xl mx-auto">
+                    探索更多关于中国队夺冠的精彩内容，包括球员故事、精彩回顾、战术分析和球迷见证。
+                </p>
+                <div class="flex flex-wrap justify-center gap-4">
+                    <a href="team.html" class="px-6 py-3 bg-golden text-dark-black rounded-lg hover:bg-opacity-90 transition-colors font-semibold">
+                        认识冠军队员
+                    </a>
+                    <a href="highlights.html" class="px-6 py-3 bg-china-red text-ivory-white rounded-lg hover:bg-opacity-90 transition-colors font-semibold">
+                        观看精彩瞬间
+                    </a>
+                    <a href="documentary.html" class="px-6 py-3 border-2 border-golden text-golden rounded-lg hover:bg-golden hover:bg-opacity-10 transition-colors font-semibold">
+                        纪录片模式
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="bg-dark-black border-t border-bronze-green pt-12 pb-6">
+        <div class="container mx-auto px-4">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8 mb-12">
+                <div>
+                    <h3 class="text-golden font-semibold text-lg mb-4">关于我们</h3>
+                    <p class="text-ivory-white opacity-80">
+                        "逐梦冠军"致力于记录和庆祝中国足球的伟大成就，保存这段珍贵的历史。
+                    </p>
+                </div>
+                <div>
+                    <h3 class="text-golden font-semibold text-lg mb-4">快速导航</h3>
+                    <ul class="space-y-2">
+                        <li><a href="team.html" class="text-ivory-white opacity-80 hover:opacity-100 hover:text-golden transition-colors">球队阵容</a></li>
+                        <li><a href="journey.html" class="text-ivory-white opacity-80 hover:opacity-100 hover:text-golden transition-colors">夺冠之路</a></li>
+                        <li><a href="data.html" class="text-ivory-white opacity-80 hover:opacity-100 hover:text-golden transition-colors">赛事数据</a></li>
+                        <li><a href="merchandise.html" class="text-ivory-white opacity-80 hover:opacity-100 hover:text-golden transition-colors">商品专区</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="text-golden font-semibold text-lg mb-4">粉丝互动</h3>
+                    <ul class="space-y-2">
+                        <li><a href="fanzone.html" class="text-ivory-white opacity-80 hover:opacity-100 hover:text-golden transition-colors">球迷之声</a></li>
+                        <li><a href="interactive.html" class="text-ivory-white opacity-80 hover:opacity-100 hover:text-golden transition-colors">互动元素</a></li>
+                        <li><a href="highlights.html" class="text-ivory-white opacity-80 hover:opacity-100 hover:text-golden transition-colors">精彩回顾</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="text-golden font-semibold text-lg mb-4">关注我们</h3>
+                    <div class="flex space-x-4">
+                        <a href="#" class="text-ivory-white hover:text-golden transition-colors">
+                            <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24"><path d="M22.46 6c-.77.35-1.6.58-2.46.69.88-.53 1.56-1.37 1.88-2.38-.83.5-1.75.85-2.72 1.05C18.37 4.5 17.26 4 16 4c-2.35 0-4.27 1.92-4.27 4.29 0 .34.04.67.11.98C8.28 9.09 5.11 7.38 3 4.79c-.37.63-.58 1.37-.58 2.15 0 1.49.75 2.81 1.91 3.56-.71 0-1.37-.2-1.95-.5v.03c0 2.08 1.48 3.82 3.44 4.21a4.22 4.22 0 0 1-1.93.07 4.28 4.28 0 0 0 4 2.98 8.521 8.521 0 0 1-5.33 1.84c-.34 0-.68-.02-1.02-.06C3.44 20.29 5.7 21 8.12 21 16 21 20.33 14.46 20.33 8.79c0-.19 0-.37-.01-.56.84-.6 1.56-1.36 2.14-2.23z"/></svg>
+                        </a>
+                        <a href="#" class="text-ivory-white hover:text-golden transition-colors">
+                            <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 1 0 0 12.324 6.162 6.162 0 0 0 0-12.324zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.406-11.845a1.44 1.44 0 1 0 0 2.881 1.44 1.44 0 0 0 0-2.881z"/></svg>
+                        </a>
+                        <a href="#" class="text-ivory-white hover:text-golden transition-colors">
+                            <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/></svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="text-center pt-6 border-t border-bronze-green">
+                <p class="text-ivory-white opacity-60 text-sm">
+                    © 2023 逐梦冠军：中国足球世界之巅. 版权所有.
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
